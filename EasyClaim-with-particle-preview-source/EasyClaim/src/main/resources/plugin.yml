@@ -1,0 +1,32 @@
+name: EasyClaim
+version: 1.0.0
+main: me.easyclaim.EasyClaim
+api-version: '1.21'
+author: EasyClaim
+description: Simple region claiming plugin
+commands:
+  wand:
+    description: Gives the claim selection tool
+    usage: /wand
+  claim:
+    description: Creates a region from your selected corners
+    usage: /claim <name>
+  addmember:
+    description: Adds a member to your region
+    usage: /addmember <region> <player>
+  removemember:
+    description: Removes a member from your region
+    usage: /removemember <region> <player>
+  delregion:
+    description: Deletes your region
+    usage: /delregion <region>
+  regions:
+    description: Lists your regions
+    usage: /regions
+  pvp:
+    description: Toggles PvP in your region
+    usage: /pvp <region> <on|off>
+permissions:
+  easyclaim.admin:
+    description: Allows managing all regions
+    default: op
